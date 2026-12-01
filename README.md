@@ -2,7 +2,7 @@
 
 # Hi, I'm Blessing Gideon 👋
 
-### Software Engineer · Frontend & Web3
+### Software Engineer · FullStack & Web3
 
 Building production-grade web apps, tools and interfaces for US and Nigerian clients, from architecture to deployment.
 
