@@ -108,8 +108,8 @@ Led product development from ideation to campus-wide deployment, managing agile 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KomeGb19&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KomeGb19&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=KomeGb19&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KomeGb19&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" /> -->
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=KomeGb19&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
